@@ -12,7 +12,8 @@ import org.json.JSONObject
 
 class KhaLocalStore(context: Context) {
 
-    private val prefs = context.getSharedPreferences("du_kha_2026_store", Context.MODE_PRIVATE)
+    private val appContext = context.applicationContext
+    private val prefs = appContext.getSharedPreferences("du_kha_2026_store", Context.MODE_PRIVATE)
 
     fun loadCompletedRoutineDays(): Set<Int> {
         val raw = prefs.getStringSet("completed_days", emptySet()) ?: emptySet()
@@ -20,7 +21,9 @@ class KhaLocalStore(context: Context) {
     }
 
     fun saveCompletedRoutineDays(days: Set<Int>) {
-        prefs.edit().putStringSet("completed_days", days.map { it.toString() }.toSet()).apply()
+        val strSet = days.map { it.toString() }.toSet()
+        prefs.edit().putStringSet("completed_days", strSet).apply()
+        ConvexSyncClient.pushStateAsync(appContext, "completed_days", JSONArray(days.toList()).toString())
     }
 
     fun loadCompletedSlotsForDay(dayNumber: Int): Set<String> {
@@ -106,7 +109,9 @@ class KhaLocalStore(context: Context) {
             }
             arr.put(obj)
         }
-        prefs.edit().putString("mistake_notes_json", arr.toString()).apply()
+        val jsonStr = arr.toString()
+        prefs.edit().putString("mistake_notes_json", jsonStr).apply()
+        ConvexSyncClient.pushStateAsync(appContext, "mistake_notes_json", jsonStr)
     }
 
     fun loadExamAttempts(): List<ExamAttemptRecord> {
