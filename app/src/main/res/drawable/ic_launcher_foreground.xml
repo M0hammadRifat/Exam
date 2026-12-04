@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Academic OMR Sheet & Crest Motif inside 66dp safe zone -->
+    <path
+        android:fillColor="#FAF8F5"
+        android:pathData="M33,26h42c2.2,0 4,1.8 4,4v48c0,2.2 -1.8,4 -4,4H33c-2.2,0 -4,-1.8 -4,-4V30C29,27.8 30.8,26 33,26z" />
+    <!-- Top Crimson Header Bar on OMR Sheet -->
+    <path
+        android:fillColor="#9E1B32"
+        android:pathData="M33,26h42c2.2,0 4,1.8 4,4v8H29v-8C29,27.8 30.8,26 33,26z" />
+    <!-- OMR Row 1 Bubbles -->
+    <path
+        android:fillColor="#9E1B32"
+        android:pathData="M40,48m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#1B2A4A"
+        android:pathData="M54,48m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0"
+        android:fillAlpha="0.25" />
+    <path
+        android:fillColor="#1B2A4A"
+        android:pathData="M68,48m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0"
+        android:fillAlpha="0.25" />
+    <!-- OMR Row 2 Bubbles -->
+    <path
+        android:fillColor="#1B2A4A"
+        android:pathData="M40,60m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0"
+        android:fillAlpha="0.25" />
+    <path
+        android:fillColor="#9E1B32"
+        android:pathData="M54,60m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#1B2A4A"
+        android:pathData="M68,60m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0"
+        android:fillAlpha="0.25" />
+    <!-- OMR Row 3 Bubbles with Checkmark Badge -->
+    <path
+        android:fillColor="#1B2A4A"
+        android:pathData="M40,72m-3.2,0a3.2,3.2 0,1 1,6.4 0a3.2,3.2 0,1 1,-6.4 0"
+        android:fillAlpha="0.25" />
+    <path
+        android:fillColor="#1E7E5A"
+        android:pathData="M65,67l-6,6l-3,-3l-2.2,2.2l5.2,5.2l8.2,-8.2z" />
+</vector>

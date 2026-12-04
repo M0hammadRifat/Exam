@@ -1,0 +1,6 @@
+{
+  "name": "DU Kha 2026",
+  "description": "Dhaka University Kha Unit 15-Day Final Study Routine, Timed OMR Model Test with -0.25 marking, AI Exam Generator & Mistake Notebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
